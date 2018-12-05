@@ -16,11 +16,11 @@ While generating code "fx" will assume the following
 2. service is defined as an interface and its name ends with Service. For eg. CartService, XxxService
 
 
-`//example service`  
-`type CartService {`  
-`  //items is an entity`  
-`  Items()`  
-`}  
+`//example service  
+type CartService {  
+  //items is an entity  
+  Items()  
+}  
 `
 
 
