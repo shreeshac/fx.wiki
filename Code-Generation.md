@@ -8,3 +8,13 @@ This information can be passed through struct tag like in `enocoding/xml` using 
 
 Same can be used to generate controller and entity objects.
 But this can't be used to generate the code for a service object as it will be an interface and default implementation is provide by "fx".
+
+While generating code "fx" will assume the following
+
+1. the entity and controller objects will have field of type fx.ObjConfig and the struct tags will pass the relevant object information. There will be 2 valid values "entity" and "controller".
+
+2. service is defined as an interface and its name ends with Service. For eg. CartService, XxxService
+
+
+
+
