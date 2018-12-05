@@ -11,7 +11,7 @@ But this can't be used to generate the code for a service object as it will be a
 
 While generating code "fx" will assume the following
 
-1. the entity and controller objects will have field of type fx.ObjConfig and the struct tags will pass the relevant object information. There will be 2 valid values "entity" and "controller".
+1. the entity and controller objects will have field of type fx.ObjConfig and the struct tag will pass the relevant object information. There will be 2 valid values "entity" and "controller".
 
 2. service is defined as an interface and its name ends with Service. For eg. CartService, XxxService
 
